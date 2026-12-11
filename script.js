@@ -1,4 +1,4 @@
-const WA="91XXXXXXXXXX";
+const WA="916206127988";
 const S=[
 ["skin","Skin Brightening","✺","Restore an even, radiant tone and a fresh glow.",["Evens skin tone","Reduces dullness","Boosts radiance"]],
 ["skin","Melasma","◐","Targeted care for stubborn pigmentation and patches.",["Reduces pigmentation","Customised plan","Sun-protection guidance"]],
